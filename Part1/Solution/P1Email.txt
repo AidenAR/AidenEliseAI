@@ -1,0 +1,44 @@
+Subject: Re: AI Escalation Concerns - Investigation Update & Action Plan
+Hi [Client X POC Name],
+Thank you for bringing this to our attention - I completely understand the urgency and want to assure you that we've taken a thorough look at what's happening. Your team's experience matters to us, and I want to walk you through what we've found and, more importantly, how we're going to fix it.
+
+WHAT WE FOUND
+
+After investigating your account, we identified that your escalation rate has increased from 9% to 19% over the past month. We've pinpointed three contributing factors:
+1. RentsRUs.com Traffic (New Source - Not Yet Fully Configured)
+As discussed in your recent support ticket, inquiries from RentsRUs.com need to be redirected to your AI's dedicated email address (CompanyXAI@companyx-leasing.com) in order for your AI assistant to handle them. Until that redirect is in place, those leads are arriving in your team's queue as unmanaged leads that bypass the AI entirely. While this currently represents a small percentage of escalated traffic (approximately 3%), it is adding volume that your team shouldn't be handling manually.
+
+Action: 
+We recommend reaching out to RentsRUs.com as soon as possible to complete this redirect. We're happy to assist with the coordination or provide any technical details they may need to set this up. Once configured, these inquiries will be handled by your AI assistant like traffic from your other sources.
+
+2. Current Residents Reaching the Leasing AI
+We noticed that some of the conversations in your queue are from current residents with maintenance-related questions (e.g., work order status updates). Since your AI assistant is configured for leasing inquiries only, it correctly identifies that it cannot assist with these requests and escalates them to your team. This has always been the case, but the new queue format may be making this volume more visible than before.
+
+Action:
+We can explore options to better route or filter current resident inquiries, so they don't land alongside your leasing prospect queue. We'd love to discuss this with you on a call - there are a few approaches depending on your team's preferences.
+
+3. New Handoff Workflow Adjustment Period
+One month ago, we transitioned your account from the daily report format to the real-time Unreviewed Queue in your CRM. While this new system gives your team faster visibility into handoffs and more flexibility in how they respond, we recognize that the transition can feel overwhelming at first - especially compared to the previous batched daily report.
+The good news: the types of questions being escalated (e.g., very specific unit details, rent negotiation requests) are exactly the kinds of questions the AI is designed to flag for human support. This means the AI is working correctly. The key difference is that your team is now seeing these in real time rather than in a once-daily summary.
+
+Action:
+I've re-attached the training materials we provided for the new workflow (see below). I'd also like to offer a refresher training session for your team to make sure everyone is comfortable with:
+- How to use the Unreviewed Queue efficiently
+- The "Chime In" feature (respond to the flagged question and let the AI continue the conversation -this is the fastest way to clear queue items)
+- The "Takeover" option for situations where your team wants to manage the full conversation
+- How to identify which items truly need attention vs. which the AI will continue to handle
+
+
+NEXT STEPS
+Here's what I propose:
+1. Immediate: Please confirm whether the RentsRUs.com redirect has been completed. If not, let's prioritize getting that set up this week - we can assist directly.
+2. This Week: Let's schedule a 30-minute call to discuss filtering options for current resident traffic and review the queue workflow with your team.
+3. Ongoing: We will continue to monitor your escalation rate closely over the next 2 - 4 weeks to confirm it trends back down as these adjustments take effect.
+I want to reassure you - your AI assistant is working as designed. The increase in your queue volume is driven by a combination of the new (not yet configured) traffic source, resident inquiries reaching the leasing channel, and the adjustment to the new real-time workflow. None of these indicate a malfunction, and all of them have clear paths to resolution.
+Please don't hesitate to reach out if you have any questions or concerns in the meantime. 
+We're here to support you and your team.
+
+Best regards,
+Aiden Ramgoolam
+Product Solutions Analyst
+EliseAI

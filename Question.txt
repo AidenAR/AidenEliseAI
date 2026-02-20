@@ -1,0 +1,56 @@
+Product Solutions Analyst
+Practical Exercise
+The purpose of this task is to see how you think and how you work. Please take no more than a few hours to
+complete it. Progress is more important than perfection at EliseAI! If you have any questions regarding the
+practical, please reach out to your point of contact within the recruiting team to provide additional context.
+Part 1: Client Investigation
+Client X is using our leasing AI only. They have 3,000 units across 12 buildings and work out of a customer
+relationship management tool (CRM, e.g., Salesforce) that integrates with our AI tool.
+They have been a customer for 1 year using the same workflow, and one month ago (after multiple months of client
+comms lead up), we changed how our handoffs* come into their system. These training materials were provided to
+their team to prepare them for this change.
+*Handoffs are questions that the AI cannot answer alone so agents must support.
+This week we received an escalated message from this client’s main POC.
+“Our AI is not working. Every conversation is coming to my team to answer and they are very concerned. Their
+queues of new traffic are absolutely full of messages and it looks like some of them are being answered and some
+are not. Help!”
+There was one other recent ticket in ZenDesk for Client X asking about adding a new marketing source,
+“RentsRUs.com”
+. In response, our support team told Client X that they must coordinate with RentsRUs.com directly
+to redirect any inquiries on their listing to their AI's email address (CompanyXAI@companyx-leasing.com).
+Otherwise, these inquiries would be directed to their team as new leads for them to manage themselves.
+Upon investigating: 19% of their total traffic is being escalated into their CRM, compared to 9% in the previous
+month.
+The traffic is coming from the following sources:
+●
+16% were from Apartments.com
+●
+31% were from Zillow
+●
+11% were from apartmentlist.com
+●
+3% were from RentsRUs.com
+●
+39% we’re from property website
+There are 3 types of traffic (guest cards) we see in their queue: Guest Card 1, Guest Card 2, Guest Card 3
+Your Task:
+Please write an email to the clients to help de-escalate and help the client toward resolution. Feel free to include
+any existing or supplemental materials you think may help.
+Part 2: Build Your Own Tool
+Your goal is to build a small internal tool that would allow you to view your churn risk properties. You will be using a
+no-code software called Retool (you will need to create a free account). This is an amazing software to add to your
+toolbelt!
+Your task:
+Create a web app that allows you to upload a CSV and filter to properties based on user adoption and conversion
+rate (for example, we could consider any property that has user adoption below 30% and a conversion rate below
+20% at a higher risk of churning).
+Please provide access to Ally Martinelli (ally@meetelise.com), Olivia Sell (olivia@meetelise.com), Sonia Mody
+(sonia@meetelise.com), Jonny Hou (jonny@meetelise.com), and Chris Anderson (chris.anderson@meetelise.com).
+Here is the data you will be using.
+Tips:
+-
+Make sure to name each of your components intuitively to make referencing them easier
+-
+To view the data, you can use a “Table” component. You should select “Use Javascript” for the data source
+and input {{XXXXX.parsedValue[0]}} (Replace XXXXX with the name you choose for the component that
+allows you to upload the CSV file.)

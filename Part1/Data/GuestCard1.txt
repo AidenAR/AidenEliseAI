@@ -1,0 +1,122 @@
+External ID: p3864663
+
+<GetYardiGuestActivity_SearchResponse>
+  <GetYardiGuestActivity_SearchResult>
+    <LeadManagement>
+      <Prospects>
+        <Prospect>
+          <Customers>
+            <Customer Type="current_resident">
+              <Identification IDValue="p3864663" IDType="ProspectID" OrganizationName="CRM"/>
+              <Identification IDValue="" IDType="ThirdPartyID" OrganizationName="MeetElise"/>
+              <Identification IDValue="t0524801" IDType="TenantID" OrganizationName="CRM"/>
+              <Identification IDValue="62246" IDType="PropertyID" OrganizationName="CRM"/>
+              <Identification IDValue="Pending" IDType="CreditCheckStatus" OrganizationName="First Advantage"/>
+              <Identification IDValue="true" IDType="NoMiddleName"/>
+              <Name>
+                <NamePrefix>Mr.</NamePrefix>
+                <FirstName>Joshua</FirstName>
+                <MiddleName/>
+                <LastName>Molone</LastName>
+              </Name>
+              <Address AddressType="current">
+                <AddressLine1>10245 W 81st Terr</AddressLine1>
+                <AddressLine2/>
+                <City>Overland Park</City>
+                <State>KS</State>
+                <PostalCode>66204</PostalCode>
+                <Country>us</Country>
+              </Address>
+              <Phone PhoneType="home">
+                <PhoneNumber>9188107444</PhoneNumber>
+              </Phone>
+              <Phone PhoneType="cell">
+                <PhoneNumber>9188107444</PhoneNumber>
+              </Phone>
+              <Email>joshetest@gmail.com</Email>
+              <Lease>
+                <CurrentRent>1277.00</CurrentRent>
+                <ExpectedMoveInDate>2023-06-06</ExpectedMoveInDate>
+                <LeaseFromDate>2023-06-06</LeaseFromDate>
+                <LeaseToDate>2024-06-05</LeaseToDate>
+                <ActualMoveIn>2023-06-06</ActualMoveIn>
+              </Lease>
+            </Customer>
+          </Customers>
+          <CustomerPreferences>
+            <TargetMoveInDate>2023-06-06</TargetMoveInDate>
+            <DesiredFloorplan>62246a1</DesiredFloorplan>
+            <DesiredUnit>
+              <MarketingName>1501</MarketingName>
+            </DesiredUnit>
+            <DesiredRent Exact="1277"/>
+            <DesiredNumBedrooms Exact="1"/>
+            <DesiredLeaseTerms>12</DesiredLeaseTerms>
+            <Comment>Occupants: 1</Comment>
+          </CustomerPreferences>
+          <Events>
+     <Event EventType="Webchat" EventDate="2023-08-01T20:28:00.0-04:00">
+              <EventID IDValue="20941357"/>
+              <Agent>
+                <AgentName>
+                  <FirstName/>
+                  <LastName>Meet Elise</LastName>
+                </AgentName>
+              </Agent>
+              <FirstContact>false</FirstContact>
+              <Comments>My sink has been broken for weeks. Basically since moving in. Someone in the leasing office said this would be fixed already. What’s the update on my work order?</Comments>
+              <EmailData>
+                <EmailAddresses>
+                  <EmailAddress Scope="To">joshetest@gmail.com</EmailAddress>
+                </EmailAddresses>
+                <Subject>Prospect Conversation</Subject>
+                <EmailBody/>
+              </EmailData>
+            </Event>
+
+            <Event EventType="Application" EventDate="2023-04-24T14:29:27-05:00">
+              <EventID IDValue="8637640"/>
+              <Agent>
+                <AgentName>
+                  <FirstName/>
+                  <LastName>AI</LastName>
+                </AgentName>
+              </Agent>
+              <FirstContact>false</FirstContact>
+              <Quotes>
+                <Quote>
+                  <QuotedRent Exact="1277.00"/>
+                </Quote>
+              </Quotes>
+            </Event>
+            <Event EventType="Other" EventDate="2023-05-03T00:00:00-05:00">
+              <EventID IDValue="8698098"/>
+              <FirstContact>false</FirstContact>
+              <Quotes>
+                <Quote>
+                  <QuotedRent Exact="1277.00"/>
+                </Quote>
+              </Quotes>
+            </Event>
+            <Event EventType="Email" EventDate="2023-04-01T15:42:00.0-05:00">
+              <EventID IDValue="24125948"/>
+              <Agent>
+                <AgentName>
+                  <FirstName/>
+                  <LastName>AI</LastName>
+                </AgentName>
+              </Agent>
+              <FirstContact>true</FirstContact>
+              <Comments>First contact</Comments>
+              <Quotes>
+                <Quote>
+                  <QuotedRent Exact="1277.00"/>
+                </Quote>
+              </Quotes>
+              <TransactionSource>Property Website</TransactionSource>
+            </Event>
+             </Prospect>
+      </Prospects>
+    </LeadManagement>
+  </GetYardiGuestActivity_SearchResult>
+</GetYardiGuestActivity_SearchResponse>

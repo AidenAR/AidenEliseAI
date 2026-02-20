@@ -1,0 +1,128 @@
+Meet your team’s
+new AI Assistant.
+
+Conversation handling - Current
+A small percentage of questions from prospects will be too difficult
+for your AI Assistant to answer, and they’ll need your help.
+
+“Can you take $500 off
+the monthly rent?”
+
+Flagged Question Examples
+
+“What brand are
+the appliances?”
+
+“Can I take you to
+dinner some time?”
+
+Hand Offs by your AI Assistant - Current
+
+Flagged Question
+When your AI Assistant
+doesn’t have the
+answer to a question.
+
+Reply Needed
+
+Questions are immediately
+added to your Unreviewed
+Queue in your CRM with the
+Marketing Source of
+“MeetElise”or “Urgent Lead”
+or “Help Needed”.
+
+Handed
+Off
+
+“Is the price negotiable,
+Can you take $500 off the
+monthly rent?”
+
+Optional: Takeover
+If you would like to take-over
+the conversation from the AI.
+Change the agent over to
+your name and reply in CRM.
+
+Reply
+
+Chime In
+View the conversation via the
+link in guestcards.
+Chime In within this
+conversation viewer to have
+the AI continue the
+conversation.
+
+Unreviewed Queue
+
+Daily reports - Former
+Your AI assistant will send you a daily activity
+report and any items that require attention.
+
+Your Daily Report
+
+Action required:
+Erin Pitzer - pitzere11@gmail.com
+
+New showings scheduled:
+Today at 10:00am: Aniya Harris - aniyaharris9@gmail.com | (260)857-1511
+Wednesday at 2:00pm: Arianne Ramirez - aariannera@gmail.com | (212)652-8872
+
+New leads responded to:
+Jessica Thompson - jscthompson@gmail.com | (646)742-9842
+Abby Michaels - abbym@yahoo.com | (646)758-2457
+
+Leads not responding to emails (please call):
+None
+Subject:
+
+Non-urgent handoffs
+
+Tours that have been scheduled in the
+past 24 hours.
+
+New prospects that your AI assistant has
+responded to in the past 24 hours.
+
+Prospects that your AI assistant has handled all follow ups with
+or the next follow up is over 7 days away.
+Prospects that are unsubscribed from
+the conversations.
+Action required
+
+New showings
+
+New leads responded to
+
+Leads not responding to emails
+Unsubscribed leads
+
+Conversation handling - Former
+
+Examples of
+flagged questions:
+
+Can you take $500 off the monthly rent?
+
+What brand are the appliances?
+
+Can I take you to dinner some time?
+
+A small percentage of
+questions from prospects
+will be too difficult for your
+AI Assistant to answer, and
+they’ll need your help.
+
+Your AI assistant will not continue
+managing this lead.
+
+Use the info from your Daily Report to search for the guest
+card in your CRM and respond to the prospect while ensuring
+you leave your AI Assistant as the Agent
+
+Urgent questions are immediately added to
+your Unreviewed Queue in your CRM with the
+Marketing Source of “MeetElise”or “Urgent

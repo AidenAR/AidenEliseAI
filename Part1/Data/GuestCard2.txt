@@ -1,0 +1,77 @@
+External ID: p2279698
+
+<GetYardiGuestActivity_SearchResponse>
+  <GetYardiGuestActivity_SearchResult>
+    <LeadManagement>
+      <Prospects>
+        <Prospect>
+          <Customers>
+            <Customer Type="prospect">
+              <Identification IDValue="p2279698" IDType="ProspectID" OrganizationName="CRM"/>
+              <Identification IDValue="2068298126" IDType="ThirdPartyID" OrganizationName="MeetElise"/>
+              <Identification IDValue="" IDType="TenantID" OrganizationName="CRM"/>
+              <Identification IDValue="10-006" IDType="PropertyID" OrganizationName="CRM"/>
+              <Identification IDValue="Credit Check Application has not been performed." IDType="CreditCheckStatus" OrganizationName=""/>
+              <Identification IDValue="true" IDType="NoMiddleName"/>
+              <Name>
+                <NamePrefix/>
+                <FirstName>Mitchell</FirstName>
+                <MiddleName/>
+                <LastName>Gregory</LastName>
+              </Name>
+              <Address AddressType="current">
+                <AddressLine1/>
+                <AddressLine2/>
+                <City/>
+                <State/>
+                <PostalCode/>
+                <Country/>
+              </Address>
+              <Email>gregtest@gmail.com</Email>
+              <Lease>
+                <ExpectedMoveInDate>0001-01-01</ExpectedMoveInDate>
+              </Lease>
+            </Customer>
+          </Customers>
+          <CustomerPreferences>
+            <TargetMoveInDate>0001-01-01</TargetMoveInDate>
+            <DesiredFloorplan/>
+            <Comment>Guest card created</Comment>
+          </CustomerPreferences>
+          <Events>
+            <Event EventType="Webservice" EventDate="2023-08-02T10:58:00.0-04:00">
+              <EventID IDValue="20941356"/>
+              <Agent>
+                <AgentName>
+                  <FirstName/>
+                  <LastName>Meet Elise</LastName>
+                </AgentName>
+              </Agent>
+              <FirstContact>true</FirstContact>
+              <Comments>First Contact</Comments>
+              <TransactionSource>RentsRUs.com</TransactionSource>
+            </Event>
+            <Event EventType="Email" EventDate="2023-08-02T11:08:00.0-04:00">
+              <EventID IDValue="20941357"/>
+              <Agent>
+                <AgentName>
+                  <FirstName/>
+                  <LastName>Meet Elise</LastName>
+                </AgentName>
+              </Agent>
+              <FirstContact>false</FirstContact>
+              <Comments>Is the rent negotiable?will someone call to letme know? </Comments>
+              <EmailData>
+                <EmailAddresses>
+                  <EmailAddress Scope="To">gregtest@gmail.com</EmailAddress>
+                </EmailAddresses>
+                <Subject>Prospect Conversation</Subject>
+                <EmailBody/>
+              </EmailData>
+            </Event>
+          </Events>
+        </Prospect>
+      </Prospects>
+    </LeadManagement>
+  </GetYardiGuestActivity_SearchResult>
+</GetYardiGuestActivity_SearchResponse>
